@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Kelas UIN</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #1b1b2f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin: 8px 0;
+}
+
+.seat-box{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin:5px;
+}
+
+.seat-box input{
+    width:60px;
+    margin-top:5px;
+    padding:4px;
+    font-size:11px;
+    text-align:center;
+    border-radius:5px;
+    border:none;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    background: gray;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.seat:hover {
+    transform: scale(1.1);
+}
+
+.selected {
+    background: limegreen;
+}
+
+.occupied {
+    background: red;
+}
+
+.legend {
+    margin-top: 20px;
+}
+
+.box {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.available-box { background: gray; }
+.selected-box { background: limegreen; }
+.occupied-box { background: red; }
+
+.info {
+    margin-top: 20px;
+    font-size: 18px;
+}
+</style>
+</head>
+<body>
+
+<h1>Jadwal Kelas Kosong UIN</h1>
+
+<div class="cinema">
+
+    <div class="row">
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat occupied"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat occupied"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+
+        <div class="seat-box">
+            <div class="seat"></div>
+            <input type="text" placeholder="Kelas">
+            <input type="text" placeholder="Jam">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+    </div>
+
+    <div class="row">
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+    </div>
+
+    <div class="row">
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+    </div>
+
+    <div class="row">
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat occupied"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+        <div class="seat-box"><div class="seat"></div><input type="text" placeholder="Kelas"><input type="text" placeholder="Jam"></div>
+    </div>
+
+</div>
+    Kelas Dipakai: <span id="count">0</span>
+
+<script>
+const seats = document.querySelectorAll('.seat');
+const count = document.getElementById('count');
+
+function updateCount(){
+    const selectedSeats =
+        document.querySelectorAll('.seat.selected');
+    count.textContent = selectedSeats.length;
+}
+
+seats.forEach(seat => {
+    seat.addEventListener('click', () => {
+
+        if(seat.classList.contains('occupied')){
+            seat.classList.remove('occupied');
+        }
+        else if(seat.classList.contains('selected')){
+            seat.classList.remove('selected');
+        }
+        else{
+            seat.classList.add('selected');
+        }
+
+        updateCount();
+    });
+});
+</script>
+
+</body>
+</html>
